@@ -1,1 +1,1 @@
-Welcome to the `ocbnn-public` wiki! Please click on a specific page to learn more.
+Note: This wiki was written for the codebase accompanying our 2019 ICML workshop paper. An updated version of our paper was accepted at NeurIPS 2020 and we've consequently refactored and updated the codebase. As such, the pages in this wiki are no longer accurate and should not be referred to.
